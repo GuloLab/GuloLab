@@ -19,6 +19,7 @@
 | Projet | Description | Stack |
 |---|---|---|
 | **[AxoLot](https://github.com/GuloLab/AxoLot)** | Maintenance et surveillance du PC (`AxoCare`, `AxoPulse` et leur lanceur). Local, sans télémétrie. | C# / .NET 10 |
+| **[CROW](https://github.com/GuloLab/CROW)** | Capturer, filmer et annoter son écran avec une seule touche. Windows 11, en français, sans compte ni cloud. | C# / .NET 10 |
 | **[SplitScreen](https://github.com/GuloLab/SplitScreen)** | Découpez votre grand écran en zones : chaque fenêtre agrandie reste à sa place. Windows 11, portable, sans installation. | C# / .NET 10 |
 
 ## Principes
