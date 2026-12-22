@@ -9,24 +9,26 @@
 </p>
 
 <p align="center">
-  <strong>Laboratoire indépendant d'expériences et d'outils locaux — sans compte, sans cloud, sans télémétrie.</strong>
+  <strong>Des logiciels et systèmes qui tournent sur votre machine — sans compte, sans serveur distant, sans suivi caché.</strong>
 </p>
 
 ---
 
 ## Projets publics
 
-| Projet | Description | Stack |
-|---|---|---|
-| **[AxoLot](https://github.com/GuloLab/AxoLot)** | Maintenance et surveillance du PC (`AxoCare`, `AxoPulse` et leur lanceur). Local, sans télémétrie. | C# / .NET 10 |
-| **[CROW](https://github.com/GuloLab/CROW)** | Capturer, filmer et annoter son écran avec une seule touche. Windows 11, en français, sans compte ni cloud. | C# / .NET 10 |
-| **[SplitScreen](https://github.com/GuloLab/SplitScreen)** | Découpez votre grand écran en zones : chaque fenêtre agrandie reste à sa place. Windows 11, portable, sans installation. | C# / .NET 10 |
+| Projet | Description | Site & doc | Stack |
+|---|---|---|---|
+| **[AxoLot](https://github.com/GuloLab/AxoLot)** | Entretien et surveillance du PC (`AxoCare`, `AxoPulse` et leur lanceur). Rien ne change sans vous être montré avant. | [axolot.gulolab.fr](https://axolot.gulolab.fr) | C# / .NET 10 |
+| **[CROW](https://github.com/GuloLab/CROW)** | Capturer, filmer, annoter et épingler son écran avec une seule touche. En français, Windows 11 et Linux (à l'essai). | [crow.gulolab.fr](https://crow.gulolab.fr) | C# / .NET 10 |
+| **[Sector](https://github.com/GuloLab/Sector)** | Découpez un grand écran en zones fixes : chaque fenêtre agrandie reste dans sa case. Windows 11 et Linux, gratuit, portable, rien à installer. | [sector.gulolab.fr](https://sector.gulolab.fr) | C# / .NET 10 |
 
-## Principes
+Un quatrième chantier, **GulOS** (systèmes Debian 13 et playbooks Windows 11), est en cours de développement : documentation et feuille de route sur [gulos.gulolab.fr](https://gulos.gulolab.fr).
 
-- **Local-first** : tout tourne sur votre machine, sans compte ni service distant.
-- **Transparent et vérifiable** : chaque action et ses limites sont documentées, avec empreintes de contrôle (`SHA-256`) sur les versions publiées.
-- **Outils ciblés** : un besoin précis, une interface claire, pas de surcharge inutile.
+## Trois règles simples
+
+- **En local d'abord** : pas de compte à créer, pas de service distant obligatoire, aucune donnée envoyée vers un serveur GuloLab.
+- **Clair et vérifiable** : les actions sensibles et les limites sont expliquées franchement ; les empreintes `SHA-256` sont publiées dès qu'elles sont disponibles.
+- **Un besoin précis** : pas de promesse miracle ni de couche superflue ajoutée sur un utilitaire simple.
 
 ---
 
