@@ -20,9 +20,10 @@
 |---|---|---|---|
 | **[AxoLot](https://github.com/GuloLab/AxoLot)** | Entretien et surveillance du PC (`AxoCare`, `AxoPulse` et leur lanceur). Rien ne change sans vous être montré avant. | [axolot.gulolab.fr](https://axolot.gulolab.fr) | C# / .NET 10 |
 | **[CROW](https://github.com/GuloLab/CROW)** | Capturer, filmer, annoter et épingler son écran avec une seule touche. En français, Windows 11 et Linux (à l'essai). | [crow.gulolab.fr](https://crow.gulolab.fr) | C# / .NET 10 |
+| **[GulOS](https://github.com/GuloLab/GulOS)** | Famille de systèmes Linux basés sur Debian 13, démarrables en live et installables (7 éditions, phase 1 en cours). | [gulos.gulolab.fr](https://gulos.gulolab.fr) | Debian 13 / Shell |
 | **[Sector](https://github.com/GuloLab/Sector)** | Découpez un grand écran en zones fixes : chaque fenêtre agrandie reste dans sa case. Windows 11 et Linux, gratuit, portable, rien à installer. | [sector.gulolab.fr](https://sector.gulolab.fr) | C# / .NET 10 |
 
-Un quatrième chantier, **GulOS** (systèmes Debian 13 et playbooks Windows 11), est en cours de développement : documentation et feuille de route sur [gulos.gulolab.fr](https://gulos.gulolab.fr).
+Les playbooks Windows 11 associés à **GulOS** restent en cours de développement : documentation et feuille de route sur [gulos.gulolab.fr](https://gulos.gulolab.fr).
 
 ## Trois règles simples
 
