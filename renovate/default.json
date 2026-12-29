@@ -1,0 +1,22 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Règles communes. Fusion automatique : minor et patch seulement, jamais une 0.x, et uniquement après une CI verte.",
+  "extends": ["config:best-practices", "schedule:weekly", ":semanticCommitsDisabled"],
+  "labels": ["dependencies"],
+  "dependencyDashboard": { "labels": ["dependencies"] },
+  "minimumReleaseAge": "7 days",
+  "prConcurrentLimit": 3,
+  "platformAutomerge": false,
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["minor", "patch"],
+      "matchCurrentVersion": "!/^v?0/",
+      "automerge": true
+    },
+    {
+      "description": "Ne tourne jamais sur une PR : la CI ne peut pas la valider",
+      "matchPackageNames": ["actions/stale"],
+      "automerge": false
+    }
+  ]
+}
